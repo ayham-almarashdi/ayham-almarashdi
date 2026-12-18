@@ -1,60 +1,70 @@
-<div align="center">
+<h1 align="center">Hi, I'm Ayham</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=B58AFF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Ayham+%F0%9F%91%8B;Backend+Developer;Java+%7C+Python+%7C+FastAPI+%7C+SpringBoot+%7C+SQL;Building+things+worth+using)](https://git.io/typing-svg)
+<h3 align="center">Backend Developer | Computer Science Student | Jordan</h3>
 
-**Backend Development · APIs · Databases**
-
-*Building products I'd actually want to use.*
-</div>
-
-## About Me
-
-```yaml
-name: Ayham
-role: Backend Developer & SE student
-focus: Python, FastAPI, SQL databases
-mindset: Learn by building real projects
-goals: Freelance · Launch my own product
-```
-
-## 🛠️ Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
-
-### Frameworks & Libraries
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge)
-![Oracle ADF](https://img.shields.io/badge/Oracle_ADF-C74634?style=for-the-badge)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
-![SQLModel](https://img.shields.io/badge/SQLModel-009688?style=for-the-badge)
-
-### Databases
-
-![Oracle](https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)
+<p align="center">
+  <img src="terminal.svg" width="700" alt="terminal" />
+</p>
 
 ---
 
-<div align="center">
+## About Me
 
-*Stay curious. Keep building.*
+- University student, about a year from graduating
+- Backend-focused: REST APIs, authentication, and database design
+- Working toward launching my own product
+- Open to local opportunities and freelance work
 
-</div>
+---
+
+## Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge" />
+</p>
+
+**Frameworks**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Flask-4B5563?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Starlette-6B7280?style=for-the-badge" />
+</p>
+
+**ORMs, Validation &amp; Auth**
+
+<p>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQLModel-0F766E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JWT-8E44AD?style=for-the-badge" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQLite-0F80CC?style=for-the-badge" />
+</p>
+
+**Other**
+
+<p>
+  <img src="https://img.shields.io/badge/Oracle%20ADF-9A1B1B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GitHub-30363D?style=for-the-badge" />
+</p>
+
+---
+
